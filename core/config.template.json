@@ -1,0 +1,39 @@
+{
+  "kalshi": {
+    "api_key": "YOUR_API_KEY",
+    "api_secret_file": "/path/to/kalshi_secret.txt",
+    "base_url": "https://api.elections.kalshi.com/trade-api/v2",
+    "paper_trading": true,
+    "max_position_size": 50,
+    "max_daily_loss": 100
+  },
+  "risk_management": {
+    "bankroll": 500,
+    "max_bet_pct": 0.05,
+    "kelly_fraction": 0.5,
+    "min_edge_pct": 5,
+    "min_roi_pct": 10,
+    "max_open_positions": 25,
+    "stop_loss_daily": -100,
+    "stop_loss_weekly": -200
+  },
+  "scanning": {
+    "categories": ["weather"],
+    "scan_interval_minutes": 30,
+    "cities": "all",
+    "days_ahead": 2,
+    "use_cache": true
+  },
+  "notifications": {
+    "enabled": false,
+    "webhook_url": "",
+    "min_ev_to_notify": 5.0
+  },
+  "engine": {
+    "scan_interval_normal": 15,
+    "scan_interval_optimal": 8,
+    "scan_interval_night": 60,
+    "max_new_orders_per_cycle": 10,
+    "budget_per_cycle": 50
+  }
+}

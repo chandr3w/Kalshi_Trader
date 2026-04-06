@@ -1,0 +1,28 @@
+# Credentials
+core/config.json
+*.txt
+.env
+
+# Cache
+.cache/
+__pycache__/
+*.pyc
+
+# Logs
+engine_logs/
+trade_logs/
+paper_logs/
+trade_data/
+paper_logs_*/
+
+# Data
+*.jsonl
+*.zip
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
